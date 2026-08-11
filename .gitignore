@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python / Pytest / Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db
